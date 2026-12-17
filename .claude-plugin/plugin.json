@@ -1,7 +1,6 @@
 {
   "name": "sic-civil",
-  "displayName": "Civil",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Civil connects Claude to SI Civil (Super Intelligence Civil), the AI system for civil engineering and civil construction. Open interactive 3D models, contractor payment claims, Gantt programmes by work area, cost estimates, ITPs, SWMS, and initial tender uploads directly inside Claude, within your role.",
   "author": {
     "name": "Applied Ontologies",
@@ -9,41 +8,23 @@
     "url": "https://sicivil.com/"
   },
   "homepage": "https://sicivil.com/",
-  "documentationUrl": "https://sicivil.com/support",
-  "supportUrl": "https://sicivil.com/support",
-  "privacyPolicyUrl": "https://sicivil.com/privacy",
-  "termsOfServiceUrl": "https://sicivil.com/terms",
-  "icon": "./assets/icon-512.png",
   "license": "MIT",
   "keywords": [
     "civil",
     "civil engineering",
     "civil construction",
     "civil estimating",
-    "construction estimating",
     "tender",
     "estimate",
     "ITP",
-    "inspection and test plan",
     "hold points",
-    "construction program",
     "programme",
-    "schedule",
     "Gantt",
-    "method statement",
     "SWMS",
-    "CEMP",
-    "management plan",
-    "quality plan",
-    "traffic management",
     "roads",
     "drainage",
     "kerb",
     "pavement",
-    "council",
-    "contractor",
-    "4D",
-    "procurement",
-    "RFQ"
+    "contractor"
   ]
 }
