@@ -14,7 +14,7 @@ Civil is made by Applied Ontologies, Queensland, Australia. Website: https://sic
 In Claude Code:
 
 ```
-/plugin install sic-civil --marketplace justme409/sic-civil-claude-plugin
+/plugin install si-civil --marketplace justme409/sic-civil-claude-plugin
 ```
 
 In Claude on the web, desktop or Cowork, add Civil from the connectors directory.
@@ -23,7 +23,7 @@ In Claude on the web, desktop or Cowork, add Civil from the connectors directory
 
 You need an SI Civil login, issued by Applied Ontologies or by your company's director. Email tom@sicivil.com for one.
 
-1. Install the plugin. In Claude Code, run `/mcp`, pick `sic-civil` and choose **Authenticate**. In Claude on the web, desktop or Cowork, choose **Connect** on the Civil connector.
+1. Install the plugin. In Claude Code, run `/mcp`, pick `si-civil` and choose **Authenticate**. In Claude on the web, desktop or Cowork, choose **Connect** on the Civil connector.
 2. Your browser opens the SI Civil sign-in page at `auth.sicivil.com`, which names the application asking for access. Enter your email and password and choose **Sign in and allow**.
 3. Directors, project managers and Superintendents also type a 6-digit code from an authenticator app. The first sign-in shows the QR code to set it up.
 
@@ -75,4 +75,4 @@ The plugin sends your requests to SI Civil at `mcp.sicivil.com`, with the access
 
 ## Disconnect
 
-In Claude Code, run `/mcp`, pick `sic-civil` and choose **Clear authentication**, or uninstall the plugin. In Claude, remove Civil in your connector settings. To sign your login out of every application at once, email tom@sicivil.com.
+In Claude Code, run `/mcp`, pick `si-civil` and choose **Clear authentication**, or uninstall the plugin. In Claude, remove Civil in your connector settings. To sign your login out of every application at once, email tom@sicivil.com.

@@ -1,7 +1,7 @@
 {
-  "name": "sic-civil",
+  "name": "si-civil",
   "displayName": "Civil",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Civil connects Claude to SI Civil (Super Intelligence Civil), the AI system for civil engineering and civil construction. Open interactive 3D models, contractor payment claims, Gantt programmes by work area, cost estimates, ITPs, SWMS, and initial tender uploads directly inside Claude, within your role.",
   "author": {
     "name": "Applied Ontologies",
