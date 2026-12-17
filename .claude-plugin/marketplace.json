@@ -10,8 +10,8 @@
     {
       "name": "sic-civil",
       "displayName": "Civil",
-      "source": "./",
-      "description": "Ask Claude about your SI Civil projects: the tender price, management plans, ITPs and hold points, SWMS, the programme, quality, procurement, the weekly look-ahead, lots, risks and documents.",
+      "source": "./plugin",
+      "description": "Explore your SI Civil projects inside Claude: interactive 3D models, contractor payment claims, programme Gantt by work area, estimates, ITPs and hold points, SWMS, lots, risks, and initial tender uploads.",
       "category": "productivity",
       "tags": [
         "civil",
