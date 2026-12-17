@@ -1,17 +1,15 @@
 ---
 name: get-started
-description: Introduces Civil (SI Civil) and walks a user through signing in, opening interactive 3D models, contractor payment claims, programmes, estimates, quality registers, and uploading initial tender packs in SI Civil. Use when the user mentions Civil, SI Civil or SI Civil, asks how to connect or sign in, or asks about their civil project's 3D model, payment claims, hold points, ITPs, programme, estimate, lots, SWMS, method statements, risks, feasibility plans, or documents.
+description: Introduces Civil (SI Civil) and walks a user through connecting, opening interactive 3D models, contractor payment claims, programmes, estimates, quality registers, and uploading initial tender packs in SI Civil. Use when the user mentions Civil or SI Civil, asks how to connect, or asks about their civil project's 3D model, payment claims, hold points, ITPs, programme, estimate, lots, SWMS, method statements, risks, feasibility plans, or documents.
 ---
 
 # Get started with Civil
 
 Civil connects Claude to SI Civil (Super Intelligence Civil). SI Civil builds a civil construction job as a 3D model with every component, prices every component with regional labour, plant, and material rates, and links ITPs, SWMS, construction methods, programme, lots, and contractor payment claims.
 
-## Sign in
+## Connecting
 
-1. Connect Civil once. In Claude (web, desktop, or mobile), choose **Connect** on the Civil connector. In Claude Code, run `/mcp`, pick `si-civil`, and choose **Authenticate**.
-2. Sign in at `auth.sicivil.com` with your SI Civil email and password, or choose **Continue with Claude** where enabled, then select **Sign in and allow**.
-3. Directors, project managers, and Superintendents also enter a 6-digit code from their authenticator app.
+Connect the bundled Civil connector once in Claude and approve access to your SI Civil account when prompted. What you see follows your appointed role on each project.
 
 ## Interactive in-chat workspaces
 
